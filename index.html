@@ -394,11 +394,11 @@
 <nav>
   <a class="nav-logo" href="#">SP</a>
   <ul class="nav-links">
-    <li><a href="#" onclick="scrollTo('about');return false;">About</a></li>
-    <li><a href="#" onclick="scrollTo('skills');return false;">Skills</a></li>
-    <li><a href="#" onclick="scrollTo('projects');return false;">Projects</a></li>
-    <li><a href="#" onclick="scrollTo('education');return false;">Education</a></li>
-    <li><a href="#" onclick="scrollTo('contact');return false;">Contact</a></li>
+    <li><a href="#" onclick="scrollToSection('about');return false;">About</a></li>
+    <li><a href="#" onclick="scrollToSection('skills');return false;">Skills</a></li>
+    <li><a href="#" onclick="scrollToSection('projects');return false;">Projects</a></li>
+    <li><a href="#" onclick="scrollToSection('education');return false;">Education</a></li>
+    <li><a href="#" onclick="scrollToSection('contact');return false;">Contact</a></li>
   </ul>
 </nav>
 
@@ -409,8 +409,8 @@
     <h1 class="hero-name">Sarthak<br><em>Parab</em></h1>
     <p class="hero-tagline">Building ML systems, web applications, and thoughtful tooling — one project at a time.</p>
     <div class="hero-cta">
-      <a href="#" onclick="scrollTo('projects');return false;" class="btn btn-primary">View Projects</a>
-      <a href="#" onclick="scrollTo('contact');return false;" class="btn btn-outline">Get in Touch</a>
+      <a href="#" onclick="scrollToSection('projects');return false;" class="btn btn-primary">View Projects</a>
+      <a href="#" onclick="scrollToSection('contact');return false;" class="btn btn-outline">Get in Touch</a>
       <a href="https://github.com/SarthakParab" target="_blank" class="btn btn-outline">GitHub ↗</a>
     </div>
   </div>
@@ -638,7 +638,7 @@
 </footer>
 
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-function scrollTo(id) {
+function scrollToSection(id) {
   var el = document.getElementById(id);
   if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
